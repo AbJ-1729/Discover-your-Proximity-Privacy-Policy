@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DYP privacy policy</title>
+<meta name="description" content="DYP keeps as little about you as it can and forgets fast. Messages and live location are end-to-end encrypted.">
+<style>
+  :root { --ground: #FFFFFF; --ink: #111418; --dust: #5A6270; --rule: #DCE6FF; --cobalt: #1450F5; --sun: #FFC21A; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ground: #101214; --ink: #F2F4F8; --dust: #A3ABB8; --rule: #22304F; --cobalt: #5D8DFF; --sun: #FFC21A; }
+  }
+  html { background: var(--ground); color: var(--ink); }
+  body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 680px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-size: 44px; line-height: 1.05; font-weight: 900; letter-spacing: -1px; color: var(--cobalt); margin: 0 0 8px; }
+  h2 { font-size: 19px; margin: 36px 0 6px; padding-top: 18px; border-top: 1px solid var(--rule); }
+  .meta { color: var(--dust); margin: 0 0 28px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: inherit; text-decoration-color: var(--sun); text-decoration-thickness: 3px; text-underline-offset: 3px; }
+  strong { font-weight: 650; }
+</style>
+</head>
+<body>
+<h1>DYP privacy policy</h1>
+<p class="meta">Effective: 14 December 2026. Applies to the DYP Android app.</p>
+<p>DYP (Discover your Proximity) lets people near each other find acquaintances or find random people to hang out with. It is run by Abhijai Chugh, an individual developer. It is built to know as little about you as possible, and to forget fast.</p>
+<h2>Kept while you have an account</h2>
+<ul>
+  <li><strong>Your email</strong>, only as a keyed hash to find your account, plus a copy sealed to a key.</li>
+  <li><strong>Your name and optional pronouns.</strong></li>
+  <li><strong>Your circles</strong> and who in each can find you.</li>
+  <li><strong>Your friends</strong>, <strong>people you blocked</strong>, and your notification choices.</li>
+  <li><strong>Your phone's public encryption keys</strong>, and your sign-in, which lasts until 30 days without opening the app. One phone per person.</li>
+  <li>A nightly backup of the above, kept on the server for 7 days, so a broken server loses no accounts.</li>
+</ul>
+<h2>Kept for minutes or hours, then gone</h2>
+<ul>
+  <li><strong>Who is near whom.</strong> Your phone sends random ids it heard over Bluetooth and Wi-Fi, which change every few minutes, and one-way tokens of nearby Wi-Fi routers and of a rough map square (about 1 km, or 16 km in Trip mode). The server only checks whether two phones match, and forgets within 15 minutes. Your exact location never leaves your phone.</li>
+  <li><strong>A daily Bluetooth secret</strong>, up to 26 hours, so the server can recognise your changing ids.</li>
+  <li><strong>Waves</strong> for 30 minutes; if you both wave, your names show to each other for 24 hours.</li>
+  <li><strong>Messages, files up to 10 MB and live location</strong>, end-to-end encrypted, so the server cannot read them. Held only until delivered: 24 hours at most, live location 1 minute. Files wait sealed on disk; everything else stays in memory. Bigger files go straight from phone to phone, and with no internet messages and live location go phone to phone over Bluetooth or Wi-Fi Direct, never through the server.</li>
+  <li>Turning finding off takes you off every radar at once; signing out or being blocked also wipes all of this for you. A server restart wipes everything here.</li>
+</ul>
+<h2>Who can find you</h2>
+<p>Only people who share a circle with you, and only on the settings you choose; names show only after you both wave, or when you both chose Open. Friends always find each other by name. <strong>Connect with nearby DYP users</strong> is off unless you turn it on; when on, any nearby DYP user who also turned it on sees your name and pronouns. Without internet, your phone shows nearby DYP phones a server-signed card of your circles, and a circle you are making shows its name and join code to phones in Bluetooth range.</p>
+<h2>Never leaves your phone</h2>
+<p>Readable copies of your chats, photos and files, your exact location (unless you share it live with someone, end-to-end encrypted, for the time you pick), and the microphone. Sound is only used to hear DYP's own inaudible signal while the radar or the Find screen is open; nothing is recorded.</p>
+<h2>What the operator can see</h2>
+<p>On the operator's own computer only: accounts, emails (after unsealing), names, circles, join dates and blocks. Never messages, files, locations or who was near whom. Every admin action is logged.</p>
+<h2>What we do not do</h2>
+<p>No ads, analytics or tracking, no selling or sharing of data, and no access to your contacts or files beyond what you choose to send.</p>
+<h2>Services we use</h2>
+<ul>
+  <li><strong>Oracle Cloud</strong> hosts the server in Hyderabad, India. Logs stay in memory and record no IP addresses.</li>
+  <li><strong>Gmail</strong> sends your sign-in code, valid for 10 minutes. Google sees your email and the code.</li>
+  <li><strong>GitHub Pages and jsDelivr</strong> serve a signed page telling the app where the server is; they see your IP, nothing else.</li>
+  <li><strong>Firebase Cloud Messaging (Google)</strong> wakes your phone for new messages, waves and people nearby. The push carries no content; Google sees only a token for your phone's copy of the app.</li>
+</ul>
+<h2>Age</h2>
+<p>DYP is for everyone. If you are under 18, use it only with a parent's or guardian's permission.</p>
+<h2>Your choices</h2>
+<p>Every radio has its own switch, and one switch turns finding off. You can change who can find you per circle, edit your name, and block anyone; they are not told, and unblocking makes them a stranger again.</p>
+<p><strong>Delete your account</strong> at the bottom of Settings. Everything is removed from the server at once, except keyed email hashes needed for blocks to keep working; nightly backups, kept on the server for 7 days, then age out. Your phone erases all chats, files and keys too. Signing out erases the phone but keeps your account. Can't open the app? Email us from your account's address and we delete it.</p>
+<h2>Changes and contact</h2>
+<p>Changes are published here with a new date. Questions: <a href="mailto:discoveryourproximity@gmail.com">discoveryourproximity@gmail.com</a></p>
+</body>
+</html>
